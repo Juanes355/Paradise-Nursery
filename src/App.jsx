@@ -43,33 +43,34 @@ function App() {
         </div>
       )}
 
-      {currentPage !== 'home' && (
-        <header className="navbar">
-          <h2>Paradise Nursery</h2>
-
-          <nav>
-            <button onClick={() => setCurrentPage('home')}>
-              Home
-            </button>
-
-            <button onClick={() => setCurrentPage('products')}>
-              Plants
-            </button>
-
-            <button onClick={() => setCurrentPage('cart')}>
-              🛒 Cart ({totalItems})
-            </button>
-          </nav>
-        </header>
+      {currentPage === 'products' && (
+        <ProductList onNavigate={setCurrentPage} />
       )}
-
-      {currentPage === 'products' && <ProductList />}
-
       {currentPage === 'cart' && (
-        <ShoppingCart
-          onContinueShopping={() => setCurrentPage('products')}
-        />
-      )}
+  <>
+    <header className="navbar">
+      <h2>Paradise Nursery</h2>
+
+      <nav>
+        <button onClick={() => setCurrentPage('home')}>
+          Home
+        </button>
+
+        <button onClick={() => setCurrentPage('products')}>
+          Plants
+        </button>
+
+        <button onClick={() => setCurrentPage('cart')}>
+          🛒 Cart ({totalItems})
+        </button>
+      </nav>
+    </header>
+
+    <ShoppingCart
+      onContinueShopping={() => setCurrentPage('products')}
+    />
+  </>
+)}
 
     </div>
   );
