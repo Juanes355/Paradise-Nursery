@@ -1,11 +1,8 @@
 
 import { useState } from 'react';
 import { useSelector } from 'react-redux';
-
-import AboutUs from './components/AboutUs';
 import ProductList from './components/ProductList';
 import ShoppingCart from './components/ShoppingCart';
-
 import './App.css';
 
 function App() {
@@ -22,7 +19,28 @@ function App() {
     <div className="app">
 
       {currentPage === 'home' && (
-        <AboutUs onStart={() => setCurrentPage('products')} />
+        <div className="landing-page">
+          <div className="landing-content">
+            <h1>Welcome to Paradise Nursery</h1>
+
+            <h2>Bring Nature Into Your Home</h2>
+
+            <p>
+              Welcome to Paradise Nursery, your destination for beautiful
+              indoor plants. We believe that plants bring life, peace
+              and happiness to every space.
+            </p>
+
+            <p>
+              Discover our collection of indoor plants and find
+              the perfect green companion for your home.
+            </p>
+
+            <button onClick={() => setCurrentPage('products')}>
+              Get Started
+            </button>
+          </div>
+        </div>
       )}
 
       {currentPage !== 'home' && (
@@ -39,15 +57,13 @@ function App() {
             </button>
 
             <button onClick={() => setCurrentPage('cart')}>
-  🛒 Cart ({totalItems})
-</button>
+              🛒 Cart ({totalItems})
+            </button>
           </nav>
         </header>
       )}
 
-      {currentPage === 'products' && (
-        <ProductList />
-      )}
+      {currentPage === 'products' && <ProductList />}
 
       {currentPage === 'cart' && (
         <ShoppingCart
