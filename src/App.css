@@ -1,0 +1,266 @@
+
+/* ESTILOS GENERALES */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f5f8f3;
+  color: #263b2b;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 18px;
+  background-color: #39734a;
+  color: white;
+  font-size: 15px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #285536;
+}
+
+/* PÁGINA DE BIENVENIDA */
+
+.landing-page {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0.25)),
+    url('https://images.unsplash.com/photo-1626965654957-fef1cb80d4b7?auto=format&fit=crop&w=2000&q=85')
+    center / cover no-repeat;
+}
+
+.landing-content {
+  max-width: 650px;
+  padding: 50px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.93);
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.landing-content h1 {
+  color: #285536;
+  font-size: 42px;
+}
+
+.landing-content h2 {
+  color: #56835c;
+}
+
+.landing-content p {
+  line-height: 1.7;
+  color: #555;
+}
+
+/* BARRA DE NAVEGACIÓN */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  background-color: #285536;
+  color: white;
+}
+
+.navbar h2 {
+  margin: 0;
+}
+
+.navbar nav {
+  display: flex;
+  gap: 12px;
+}
+
+.navbar button {
+  background-color: #ffffff;
+  color: #285536;
+  font-weight: bold;
+}
+
+.navbar button:hover {
+  background-color: #dcebd8;
+}
+
+/* CATÁLOGO */
+
+.product-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 25px;
+}
+
+.product-page > h1 {
+  text-align: center;
+  color: #285536;
+  margin-bottom: 40px;
+}
+
+.plant-category {
+  margin-bottom: 45px;
+}
+
+.plant-category h2 {
+  color: #39734a;
+  border-bottom: 2px solid #c6d9c2;
+  padding-bottom: 10px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+}
+
+.product-card {
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 30%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+
+.product-card h3 {
+  color: #285536;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #39734a;
+}
+
+/* CARRITO DE COMPRAS */
+
+.shopping-cart {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px 25px;
+}
+
+.shopping-cart h1 {
+  color: #285536;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 20px;
+  margin-bottom: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.cart-item img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+  flex-shrink: 0;
+}
+
+.cart-item-info {
+  flex: 1;
+  text-align: left;
+}
+
+.cart-item-info h3 {
+  color: #285536;
+}
+
+.cart-item-info p {
+  color: #555;
+}
+
+.quantity-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.remove-button {
+  margin-top: 5px;
+  background-color: #b94b4b;
+}
+
+.remove-button:hover {
+  background-color: #913737;
+}
+
+.shopping-cart h2 {
+  color: #285536;
+  text-align: right;
+  margin: 25px 0;
+}
+
+/* DISEÑO PARA CELULARES */
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .navbar nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .landing-content {
+    padding: 25px;
+  }
+
+  .landing-content h1 {
+    font-size: 30px;
+  }
+
+  .cart-item {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cart-item-info {
+    text-align: center;
+  }
+
+  .quantity-controls {
+    justify-content: center;
+  }
+
+  .shopping-cart h2 {
+    text-align: center;
+  }
+}
