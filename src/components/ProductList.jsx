@@ -2,49 +2,31 @@
 import { useDispatch } from 'react-redux';
 import { addToCart } from '../redux/CartSlice';
 
+
 const plants = [
-  {
-    id: 1,
-    name: 'Snake Plant',
-    price: 45000,
-    category: 'Low Light Plants',
-    image: '/images/snake-plant.jpg'
-  },
-  {
-    id: 2,
-    name: 'Peace Lily',
-    price: 55000,
-    category: 'Low Light Plants',
-    image: '/images/peace-lily.jpg'
-  },
-  {
-    id: 3,
-    name: 'Monstera Deliciosa',
-    price: 85000,
-    category: 'Tropical Plants',
-    image: 'https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600&auto=format&fit=crop'
-  },
-  {
-    id: 4,
-    name: 'Areca Palm',
-    price: 75000,
-    category: 'Tropical Plants',
-    image: '/images/areca-palm.jpg'
-  },
-  {
-    id: 5,
-    name: 'Aloe Vera',
-    price: 35000,
-    category: 'Succulents',
-    image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600&auto=format&fit=crop'
-  },
-  {
-    id: 6,
-    name: 'Echeveria',
-    price: 30000,
-    category: 'Succulents',
-    image: '/images/echeveria.jpg'
-  }
+  // LOW LIGHT PLANTS
+  { id: 1, name: 'Snake Plant', price: 45000, category: 'Low Light Plants', image: '/images/snake-plant.jpg' },
+  { id: 2, name: 'Peace Lily', price: 55000, category: 'Low Light Plants', image: '/images/peace-lily.jpg' },
+  { id: 7, name: 'ZZ Plant', price: 60000, category: 'Low Light Plants', image: 'https://images.unsplash.com/photo-1632207691143-643e2e9a9361?w=600' },
+  { id: 8, name: 'Pothos', price: 40000, category: 'Low Light Plants', image: 'https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600' },
+  { id: 9, name: 'Chinese Evergreen', price: 65000, category: 'Low Light Plants', image: 'https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?w=600' },
+  { id: 10, name: 'Cast Iron Plant', price: 70000, category: 'Low Light Plants', image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600' },
+
+  // TROPICAL PLANTS
+  { id: 3, name: 'Monstera Deliciosa', price: 85000, category: 'Tropical Plants', image: 'https://images.unsplash.com/photo-1614594975525-e45190c55d0b?w=600' },
+  { id: 4, name: 'Areca Palm', price: 75000, category: 'Tropical Plants', image: '/images/areca-palm.jpg' },
+  { id: 11, name: 'Bird of Paradise', price: 95000, category: 'Tropical Plants', image: 'https://images.unsplash.com/photo-1597055181300-dc4c8e4f5e3c?w=600' },
+  { id: 12, name: 'Calathea', price: 68000, category: 'Tropical Plants', image: 'https://images.unsplash.com/photo-1593691509543-c55fb32e5cee?w=600' },
+  { id: 13, name: 'Rubber Plant', price: 72000, category: 'Tropical Plants', image: 'https://images.unsplash.com/photo-1501004318641-b39e6451bec6?w=600' },
+  { id: 14, name: 'Philodendron', price: 58000, category: 'Tropical Plants', image: 'https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600' },
+
+  // SUCCULENTS
+  { id: 5, name: 'Aloe Vera', price: 35000, category: 'Succulents', image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600' },
+  { id: 6, name: 'Echeveria', price: 30000, category: 'Succulents', image: '/images/echeveria.jpg' },
+  { id: 15, name: 'Jade Plant', price: 38000, category: 'Succulents', image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600' },
+  { id: 16, name: 'Haworthia', price: 32000, category: 'Succulents', image: 'https://images.unsplash.com/photo-1459411552884-841db9b3cc2a?w=600' },
+  { id: 17, name: 'String of Pearls', price: 42000, category: 'Succulents', image: 'https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=600' },
+  { id: 18, name: 'Kalanchoe', price: 36000, category: 'Succulents', image: 'https://images.unsplash.com/photo-1509423350716-97f9360b4e09?w=600' }
 ];
 
 function ProductList() {
